@@ -2,9 +2,11 @@
 
 **English** · [한국어](README.ko.md)
 
-**Ma**de **by** the **k**ind **o**f people who build what they wish existed.
+**Ma**de **by** the **k**ind **o**f people who want to make the world a better place.
 
-We’re two developers who build tools for our own work and share them here. Sometimes we want a coding agent to follow our release checklist. Sometimes we just want to clean the keyboard.
+*One small tool at a time.*
+
+We’re two developers who build what we wish existed and share it here. Sometimes we want a coding agent to follow our release checklist. Sometimes we just want to clean the keyboard.
 
 ## What we build
 
