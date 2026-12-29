@@ -1,40 +1,26 @@
 # mabyko
 
-Korea-born, globally built.
+**English** · [한국어](README.ko.md)
 
-mabyko is an engineering team building practical tools for developers and AI agents.  
-We focus on workflows that make software work clearer, safer, and easier to repeat.
+**Ma**de **by** the **k**ind **o**f people who want to make the world a better place.
 
-## What We Build
+*One small tool at a time.*
 
-- Agent skills and reusable workflows
-- Developer productivity tools
-- Automation for coding, documentation, review, and release work
-- Open-source utilities shaped by real engineering practice
+We’re two developers who build what we wish existed and share it here. Sometimes we want a coding agent to follow our release checklist. Sometimes we just want to clean the keyboard.
 
-## Principles
+## What we build
 
-- Build useful things first
-- Keep workflows explicit and repeatable
-- Prefer small, composable tools
-- Document decisions clearly
-- Design for global developers
+- [Plugback](https://github.com/mabyko/plugback) puts your windows back where you left them when you reconnect a display.
+- [KeyPause](https://github.com/mabyko/KeyPause) lets you wipe down your keyboard without typing into whatever’s open.
+- [Mabyko Mono](https://github.com/mabyko/MabykoMono) keeps Korean and Latin text aligned in your code editor.
+- [AgentSkills](https://github.com/mabyko/AgentSkills) gives coding agents reusable instructions for tasks like reviewing and releasing code.
 
-## Open Source
+We like small tools that work well together. For workflows we repeat, we write down the steps and the decisions behind them.
 
-Our projects are built in public where possible.  
-We welcome issues, ideas, and contributions from developers everywhere.
+## What do you wish existed?
 
-## Language
+If you keep working around the same problem, open an issue in the relevant repository. Tell us what you’re trying to do and how you do it today. We welcome bug reports, documentation fixes, and pull requests.
 
-We work in English by default for global collaboration.  
-Some projects may also include Korean documentation.
+We work in English so people everywhere can join in. Some projects also have Korean documentation.
 
-## About the Name
-
-`mabyko` comes from “made by koreans.”  
-It reflects where we started, not a boundary around who can join or use what we build.
-
-## Links
-
-- GitHub: https://github.com/mabyko
+[Explore all our repositories](https://github.com/orgs/mabyko/repositories)
